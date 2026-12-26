@@ -21,7 +21,7 @@
 title: Dr. Krishna Ram's Personal Website
 email: mrkrishnaram@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Assistant Professor of Economics at Dr. B. R. Ambedkar University Delhi
+  Associate Professor of Economics at Dr. B. R. Ambedkar University Delhi
 baseurl: "" # the subpath of your site, e.g. /blog
 url: https://drkrishnaram.github.io
 #twitter_username: jekyllrb
